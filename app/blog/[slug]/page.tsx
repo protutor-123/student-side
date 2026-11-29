@@ -55,7 +55,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <main className="flex-grow">
         <article className="mx-auto max-w-3xl px-4 py-16 sm:px-6 lg:py-24">
           <Link href="/blog" className="text-sm font-medium text-accent-blue hover:underline">
-            &larr; All posts
+            &larr; Curriculum Knowledge Center
           </Link>
           <header className="mt-6 mb-10">
             <time dateTime={post.date} className="text-sm text-zinc-500">

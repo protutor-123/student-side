@@ -1,12 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Script from 'next/script';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { formatDate, getPublishedPosts } from '../lib/blog';
 
 export const metadata: Metadata = {
-  title: 'Blog',
-  description: 'Study tips, exam guidance and curriculum insights for IB, IGCSE, CBSE and SAT/ACT students from Protutor360 tutors.',
+  title: 'Curriculum Knowledge Center',
+  description: 'Study guides, exam prep and curriculum insights for IB, IGCSE, CBSE and SAT/ACT students from Protutor360 tutors.',
   alternates: { canonical: 'https://www.Protutor360.com/blog' },
 };
 
@@ -19,15 +20,13 @@ export default function BlogIndexPage() {
       <main className="flex-grow">
         <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
           <header className="mb-12 max-w-2xl">
-            <h1 className="text-4xl font-extrabold tracking-tight text-navy sm:text-5xl">Blog</h1>
+            <h1 className="text-4xl font-extrabold tracking-tight text-navy sm:text-5xl">Curriculum Knowledge Center</h1>
             <p className="mt-4 text-lg text-zinc-600">
-              Study tips, exam guidance and curriculum insights from our tutors.
+              Study guides, exam prep and curriculum insights from our tutors.
             </p>
           </header>
 
-          {posts.length === 0 ? (
-            <p className="text-zinc-500">No posts yet — check back soon.</p>
-          ) : (
+          {posts.length > 0 && (
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
               {posts.map((post) => (
                 <Link
@@ -61,6 +60,14 @@ export default function BlogIndexPage() {
               ))}
             </div>
           )}
+
+          {/* Soro-hosted articles */}
+          <div id="soro-blog" className={posts.length > 0 ? 'mt-16' : undefined} />
+          <Script
+            id="soro-blog-embed"
+            src="https://app.trysoro.com/api/embed/a0c00871-6725-4f56-b2b0-754cba36b0db"
+            strategy="afterInteractive"
+          />
         </section>
       </main>
       <Footer />

@@ -12,7 +12,7 @@ export default function Navbar() {
     { label: 'Results', href: '/#results' },
     { label: 'How We Work', href: '/#how-we-work' },
     { label: 'About', href: '/#about' },
-    { label: 'Blog', href: '/blog' },
+    { label: 'Curriculum Knowledge Center', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ];
 
@@ -31,12 +31,12 @@ export default function Navbar() {
           </div>
 
           {/* Desktop Nav Links */}
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden xl:flex items-center space-x-7">
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
-                className="text-sm font-medium text-zinc-600 transition-colors hover:text-accent-blue"
+                className="whitespace-nowrap text-sm font-medium text-zinc-600 transition-colors hover:text-accent-blue"
               >
                 {link.label}
               </a>
@@ -44,7 +44,7 @@ export default function Navbar() {
           </div>
 
           {/* Desktop CTA */}
-          <div className="hidden md:flex items-center gap-3">
+          <div className="hidden xl:flex items-center gap-3">
             <a
               href={whatsappHref}
               target="_blank"
@@ -66,7 +66,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile hamburger menu button */}
-          <div className="flex md:hidden">
+          <div className="flex xl:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
               type="button"
@@ -93,7 +93,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="md:hidden border-t border-zinc-100 bg-white px-4 pt-2 pb-4 space-y-1 shadow-lg" id="mobile-menu">
+        <div className="xl:hidden border-t border-zinc-100 bg-white px-4 pt-2 pb-4 space-y-1 shadow-lg" id="mobile-menu">
           {navLinks.map((link) => (
             <a
               key={link.label}
