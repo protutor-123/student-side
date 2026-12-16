@@ -6,7 +6,7 @@ import Footer from '../components/Footer';
 import { formatDate, getPublishedPosts } from '../lib/blog';
 
 export const metadata: Metadata = {
-  title: 'Curriculum Knowledge Center',
+  title: 'Blog',
   description: 'Study guides, exam prep and curriculum insights for IB, IGCSE, CBSE and SAT/ACT students from Protutor360 tutors.',
   alternates: { canonical: 'https://www.Protutor360.com/blog' },
 };
@@ -20,7 +20,7 @@ export default function BlogIndexPage() {
       <main className="flex-grow">
         <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-24">
           <header className="mb-12 max-w-2xl">
-            <h1 className="text-4xl font-extrabold tracking-tight text-navy sm:text-5xl">Curriculum Knowledge Center</h1>
+            <h1 className="text-4xl font-extrabold tracking-tight text-navy sm:text-5xl">Blog</h1>
             <p className="mt-4 text-lg text-zinc-600">
               Study guides, exam prep and curriculum insights from our tutors.
             </p>

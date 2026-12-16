@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
 import WhatsAppButton from "./components/WhatsAppButton";
+import MetaPixel from "./components/MetaPixel";
+import { Suspense } from "react";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -108,6 +110,9 @@ export default function RootLayout({
             gtag('config', '${GOOGLE_ADS_ID}');
           `}
         </Script>
+        <Suspense fallback={null}>
+          <MetaPixel />
+        </Suspense>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -146,8 +151,8 @@ export default function RootLayout({
                 ],
               },
               sameAs: [
-                'https://www.facebook.com/share/18APFT2B9b/',
-                'https://www.instagram.com/ProTutorthreesixtydegree',
+                'https://www.facebook.com/share/1MsmQuahM7/',
+                'https://www.instagram.com/protutor360degree/',
               ],
             }),
           }}
