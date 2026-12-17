@@ -10,6 +10,7 @@ import HowWeWork from './components/HowWeWork';
 import About from './components/About';
 import Footer from './components/Footer';
 import ParentPopup from './components/ParentPopup';
+import OffersPopup from './components/OffersPopup';
 
 const FAQ_DATA = [
   {
@@ -68,6 +69,9 @@ export default function Home() {
 
       {/* Parent discount popup (shows once per visitor) */}
       <ParentPopup />
+
+      {/* Winter camp offers popup (after the parent popup closes, once per session) */}
+      <OffersPopup />
 
       {/* 1. Sticky Navigation Bar */}
       <Navbar />

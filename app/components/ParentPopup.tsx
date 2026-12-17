@@ -2,6 +2,7 @@
 
 import { useActionState, useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
+import { PARENT_POPUP_CLOSED_EVENT } from './OffersPopup';
 import { submitParentPopup, ParentPopupActionState } from '@/app/actions/submit-parent-popup';
 
 const DISMISSED_KEY = 'parentPopupDismissed';
@@ -43,6 +44,7 @@ export default function ParentPopup() {
   function dismiss() {
     localStorage.setItem(DISMISSED_KEY, 'true');
     setVisible(false);
+    window.dispatchEvent(new Event(PARENT_POPUP_CLOSED_EVENT));
   }
 
   if (!visible) return null;
